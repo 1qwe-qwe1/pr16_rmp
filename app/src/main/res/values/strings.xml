@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">pr16_rmp</string>
+    <string name="load">LOAD</string>
+    <string name="save">SAVE</string>
+</resources>
